@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request an Order — Crypto Checkout | GameDealShop</title>
+<meta name="description" content="Request a console and get a crypto invoice within 1 hour. Pay with BTC, ETH or USDT. Free 3–5 day US shipping and 30-day returns.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B1220">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://gamedealshop.com/checkout.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GameDealShop">
+<meta property="og:title" content="Request an Order — Crypto Checkout | GameDealShop">
+<meta property="og:description" content="Request a console and get a crypto invoice within 1 hour. Pay with BTC, ETH or USDT. Free 3–5 day US shipping and 30-day returns.">
+<meta property="og:url" content="https://gamedealshop.com/checkout.html">
+<meta property="og:image" content="https://gamedealshop.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Request an Order — Crypto Checkout | GameDealShop">
+<meta name="twitter:description" content="Request a console and get a crypto invoice within 1 hour. Pay with BTC, ETH or USDT. Free 3–5 day US shipping and 30-day returns.">
+<meta name="twitter:image" content="https://gamedealshop.com/assets/img/og.png">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="promo-bar"><div class="container"><span class="promo-dot" aria-hidden="true"></span><span>Holiday promo: <strong>$50 off</strong> every console. No code needed.</span></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="GameDealShop home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.2 6h9.6c3.5 0 5.3 2.6 5.9 5.7l.8 4.1c.5 2.6-1.1 4.4-3.3 4.4-1.3 0-2.2-.7-3-1.7l-1.1-1.4H8L6.9 18.5c-.8 1-1.7 1.7-3 1.7-2.2 0-3.8-1.8-3.3-4.4l.8-4.1C2 8.6 3.8 6 7.2 6z"/><rect x="5" y="10.4" width="5.4" height="1.7" rx="0.7" fill="#0B1220"/><rect x="6.85" y="8.55" width="1.7" height="5.4" rx="0.7" fill="#0B1220"/><circle cx="16.4" cy="10.6" r="1.1" fill="#0B1220"/><circle cx="18.6" cy="12.6" r="1.1" fill="#0B1220"/></svg></span>
+      <span class="brand-word">Game<span>Deal</span>Shop</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-link" href="index.html#consoles">Shop</a><a class="nav-link" href="shipping.html">Shipping</a><a class="nav-link" href="returns.html">Returns</a><a class="nav-link" href="faq.html">FAQ</a><a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm nav-cta" href="checkout.html">Start an order <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+  <a href="index.html#consoles">Shop<span>$50 off</span></a><a href="shipping.html">Shipping</a><a href="returns.html">Returns</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+  <a class="btn btn-primary btn-block" href="checkout.html">Start an order <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+</nav>
+
+<main id="main">
+
+<section class="page-hero" id="checkout-hero">
+  <div class="container">
+    <div class="kicker">Crypto checkout</div>
+    <h1>Request your order.</h1>
+    <p>No payment is taken on this page. Fill in the details and we'll email a crypto invoice within 1 hour.</p>
+  </div>
+</section>
+
+<div class="container checkout-layout">
+  <form class="checkout-form" id="order-form" novalidate>
+    <fieldset class="form-section">
+      <legend><span class="step-num">1</span>Contact</legend>
+      <div class="field-grid">
+        <div class="field field-full">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Alex Morgan" required>
+          <p class="field-error" id="name-error"></p>
+        </div>
+        <div class="field field-full">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+          <p class="field-error" id="email-error"></p>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="form-section">
+      <legend><span class="step-num">2</span>Shipping address</legend>
+      <div class="field-grid">
+        <div class="field field-full">
+          <label for="street">Street address</label>
+          <input type="text" id="street" name="street" autocomplete="address-line1" placeholder="123 Main St" required>
+          <p class="field-error" id="street-error"></p>
+        </div>
+        <div class="field field-full">
+          <label for="apt">Apartment, suite or unit <span class="label-optional">(optional)</span></label>
+          <input type="text" id="apt" name="apt" autocomplete="address-line2" placeholder="Apt 4">
+        </div>
+        <div class="field">
+          <label for="city">City</label>
+          <input type="text" id="city" name="city" autocomplete="address-level2" placeholder="Austin" required>
+          <p class="field-error" id="city-error"></p>
+        </div>
+        <div class="field">
+          <label for="state">State</label>
+          <select id="state" name="state" autocomplete="address-level1" required><option value="">Select state</option><option value="AL">AL</option><option value="AK">AK</option><option value="AZ">AZ</option><option value="AR">AR</option><option value="CA">CA</option><option value="CO">CO</option><option value="CT">CT</option><option value="DE">DE</option><option value="DC">DC</option><option value="FL">FL</option><option value="GA">GA</option><option value="HI">HI</option><option value="ID">ID</option><option value="IL">IL</option><option value="IN">IN</option><option value="IA">IA</option><option value="KS">KS</option><option value="KY">KY</option><option value="LA">LA</option><option value="ME">ME</option><option value="MD">MD</option><option value="MA">MA</option><option value="MI">MI</option><option value="MN">MN</option><option value="MS">MS</option><option value="MO">MO</option><option value="MT">MT</option><option value="NE">NE</option><option value="NV">NV</option><option value="NH">NH</option><option value="NJ">NJ</option><option value="NM">NM</option><option value="NY">NY</option><option value="NC">NC</option><option value="ND">ND</option><option value="OH">OH</option><option value="OK">OK</option><option value="OR">OR</option><option value="PA">PA</option><option value="RI">RI</option><option value="SC">SC</option><option value="SD">SD</option><option value="TN">TN</option><option value="TX">TX</option><option value="UT">UT</option><option value="VT">VT</option><option value="VA">VA</option><option value="WA">WA</option><option value="WV">WV</option><option value="WI">WI</option><option value="WY">WY</option></select>
+          <p class="field-error" id="state-error"></p>
+        </div>
+        <div class="field">
+          <label for="zip">ZIP code</label>
+          <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" placeholder="78701" maxlength="10" required>
+          <p class="field-error" id="zip-error"></p>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="form-section">
+      <legend><span class="step-num">3</span>Console</legend>
+      <div class="field">
+        <label for="product">Choose a console</label>
+        <select id="product" name="product" required><option value="ps5-pro" selected data-name="PlayStation 5 Pro" data-price="529.00" data-list="579.00" data-meta="2TB · Disc-free" data-image="assets/img/ps5-pro/05_box_front.jpg">PlayStation 5 Pro — $529.00</option><option value="ps5-slim-disc" data-name="PlayStation 5 Slim Disc Edition" data-price="349.00" data-list="399.00" data-meta="1TB · Disc drive" data-image="assets/img/ps5-slim-disc/01_front.jpg">PlayStation 5 Slim Disc Edition — $349.00</option><option value="ps5-slim-digital" data-name="PlayStation 5 Slim Digital Edition" data-price="299.99" data-list="349.99" data-meta="1TB · Disc-free" data-image="assets/img/ps5-slim-digital/01_front.jpg">PlayStation 5 Slim Digital Edition — $299.99</option><option value="xbox-series-x" data-name="Xbox Series X" data-price="329.00" data-list="379.00" data-meta="1TB · Disc drive" data-image="assets/img/xbox-series-x/01_front.jpg">Xbox Series X — $329.00</option><option value="xbox-series-s" data-name="Xbox Series S" data-price="149.00" data-list="199.00" data-meta="512GB · All-digital" data-image="assets/img/xbox-series-s/01_front.jpg">Xbox Series S — $149.00</option></select>
+        <p class="field-error" id="product-error"></p>
+      </div>
+      <p class="promo-note spaced"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg> The $50 promo is already included in every price.</p>
+    </fieldset>
+
+    <fieldset class="form-section">
+      <legend><span class="step-num">4</span>Pay with</legend>
+      <div class="radio-grid">
+        <div class="radio-card">
+          <input type="radio" id="pay-btc" name="crypto" value="BTC" data-label="Bitcoin (BTC)">
+          <label for="pay-btc"><b>Bitcoin</b><span>BTC</span></label>
+        </div>
+        <div class="radio-card">
+          <input type="radio" id="pay-eth" name="crypto" value="ETH" data-label="Ethereum (ETH)">
+          <label for="pay-eth"><b>Ethereum</b><span>ETH</span></label>
+        </div>
+        <div class="radio-card">
+          <input type="radio" id="pay-usdt" name="crypto" value="USDT" data-label="Tether (USDT)">
+          <label for="pay-usdt"><b>Tether</b><span>USDT</span></label>
+        </div>
+      </div>
+      <p class="field-error" id="crypto-error" role="alert"></p>
+      <p class="promo-note spaced"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> The invoice includes the wallet address, exact amount and network.</p>
+    </fieldset>
+
+    <div>
+      <button class="btn btn-primary btn-block buy-btn" type="submit">Request invoice <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      <p class="form-footnote spaced">By requesting an invoice you agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>. This is an order request, not a payment.</p>
+    </div>
+  </form>
+
+  <aside class="order-summary" aria-label="Order summary">
+    <div class="order-summary-head">Order summary</div>
+    <div class="summary-product">
+      <div class="summary-thumb" id="summary-thumb"><img src="assets/img/ps5-pro/05_box_front.jpg" alt="" width="74" height="74"></div>
+      <div>
+        <div class="summary-product-name" id="summary-name">PlayStation 5 Pro</div>
+        <div class="summary-product-meta" id="summary-meta">2TB · Disc-free · Open-box / like new, tested, complete</div>
+      </div>
+    </div>
+    <div class="summary-rows">
+      <div class="summary-row"><span>List price</span><span id="summary-list">$579.00</span></div>
+      <div class="summary-row"><span>$50 promo</span><span class="discount" id="summary-discount">−$50.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+    </div>
+    <div class="summary-total"><span>Total</span><span class="total-amount" id="summary-total">$529.00</span></div>
+    <p class="summary-note">Price in USD. The crypto amount and network are set on your invoice. Nothing is charged on this page.</p>
+  </aside>
+</div>
+
+<section class="container">
+  <div class="confirmation" id="confirmation" hidden>
+    <div class="confirm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>
+    <h2>Order request received.</h2>
+    <p class="confirm-lede">Invoice follows within 1 hour at <b id="confirm-email">your email</b>. It includes the wallet address, exact amount and network.</p>
+    <div class="confirm-details">
+      <div class="summary-row"><span>Order</span><b id="confirm-order">—</b></div>
+      <div class="summary-row"><span>Console</span><b id="confirm-product">—</b></div>
+      <div class="summary-row"><span>Total</span><b id="confirm-total">—</b></div>
+      <div class="summary-row"><span>Pay with</span><b id="confirm-pay">—</b></div>
+    </div>
+    <p class="small">Nothing has been charged yet. Your order ships after the crypto payment confirms on-chain. If the invoice doesn't arrive, check spam and then email <a class="inline-link" href="mailto:support@gamedealshop.com">support@gamedealshop.com</a>.</p>
+    <div class="confirm-actions">
+      <a class="btn btn-primary" href="index.html">Back to shop</a>
+      <a class="btn btn-ghost" href="shipping.html">Shipping details</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="GameDealShop home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.2 6h9.6c3.5 0 5.3 2.6 5.9 5.7l.8 4.1c.5 2.6-1.1 4.4-3.3 4.4-1.3 0-2.2-.7-3-1.7l-1.1-1.4H8L6.9 18.5c-.8 1-1.7 1.7-3 1.7-2.2 0-3.8-1.8-3.3-4.4l.8-4.1C2 8.6 3.8 6 7.2 6z"/><rect x="5" y="10.4" width="5.4" height="1.7" rx="0.7" fill="#0B1220"/><rect x="6.85" y="8.55" width="1.7" height="5.4" rx="0.7" fill="#0B1220"/><circle cx="16.4" cy="10.6" r="1.1" fill="#0B1220"/><circle cx="18.6" cy="12.6" r="1.1" fill="#0B1220"/></svg></span>
+          <span class="brand-word">Game<span>Deal</span>Shop</span>
+        </a>
+        <p>Open-box PlayStation and Xbox consoles, tested and complete. Free US shipping, 30-day returns, crypto checkout.</p>
+        <div class="footer-crypto">
+          <span class="pay-chip"><b>BTC</b></span>
+          <span class="pay-chip"><b>ETH</b></span>
+          <span class="pay-chip"><b>USDT</b></span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul><li><a href="ps5-pro.html">PS5 Pro — $529.00</a></li><li><a href="ps5-slim-disc.html">PS5 Slim Disc — $349.00</a></li><li><a href="ps5-slim-digital.html">PS5 Slim Digital — $299.99</a></li><li><a href="xbox-series-x.html">Xbox Series X — $329.00</a></li><li><a href="xbox-series-s.html">Xbox Series S — $149.00</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul><li><a href="shipping.html">Shipping</a></li><li><a href="returns.html">Returns</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="checkout.html">Start an order</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h3>Policies</h3>
+        <ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GameDealShop. Prices in USD.</span>
+      <span><a href="mailto:support@gamedealshop.com">support@gamedealshop.com</a> · Crypto only</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
